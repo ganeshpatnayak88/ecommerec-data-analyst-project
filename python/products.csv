@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,Cost,Supplier
+P001,Laptop,Electronics,800.0,Techmart
+P002,T-Shirt,Fashion,200.0,TrendWear
+P003,Headphones,Electronics,500.0,soundmax
+P004,Coffee maker,Home Appliance,400.0,BrewHouse
+P005,Backpack,Fashion,150.0,CarryPro
+P006,Smartphone,Electronics,1500.0,not there
+P007,Shoes,Fashion,0.0,FootWorks
+P008,Blender,Home Appliance,250.0,KitchenPro
+P009,Book,Stationery,100.0,EduWorld
+P010,Smartwatch,Electronics,700.0,TechMart
+P011,Microwave,Home Appliance,800.0,CookEase
+P012,Jeans,Fashion,350.0,TrendWear
+P013,Table Lamp,Home Decor,200.0,LightWorld
+P014,Tablet,Electronics,1200.0,TechMart
+P015,Water Bottle,Accessories,100.0,AquaPure
+P016,Mouse,Electronics,0.0,SoundMax
+P017,Wallet,Fashion,200.0,CarryPro
+P018,Pen Set,Stationery,80.0,EduWorld
+P019,Mixer,Home Appliance,350.0,KitchenPro
+P020,Monitor,Electronics,1000.0,TechMart

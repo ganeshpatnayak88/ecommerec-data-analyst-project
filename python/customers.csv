@@ -1,0 +1,21 @@
+CustomerID,CustomerName,Age,Gender,City,Region
+C001,Ramesh Kumar,28,M,Delhi,North
+C002,Priya Singh,34,F,Bangalore,South
+C003,Arjun Patel,26,M,Mumbai,West
+C004,Sneha Reddy,30,F,Kolkata,East
+C005,Vijay Sharma,0,M,Delhi,North
+C006,Kavya Nair,29,F,chennai,South
+C007,Aditya Mehta,31,M,Bhubaneshwar,East
+C008,Meena Das,27,F,Pune,West
+C009,Rahul Verma,33,M,Jaipur,North
+C010,Aishwarya Rao,24,F,Hyderabad,South
+C011,Karan Singh,32,M,Hyderabad,South
+C012,Neha Gupta,29,F,Hyderabad,South
+C013,Arvind Iyer,26,M,chennai,East
+C014,Divya Jain,0,F,Kochi,South
+C015,Rajesh Khanna,27,M,Chandigarh,North
+C016,Isha Bansal,25,F,surat,West
+C017,Manish Pandey,30,M,patna,East
+C018,Reena Joseph,28,F,trivandrum,South
+C019,Mohit Goyal,29,M,Delhi,North
+C020,Tanya Kapoor,0,F,ahmedabad,West
